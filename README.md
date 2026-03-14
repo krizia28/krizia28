@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://krizia28.github.io/yume-no-maho/imgsrc/logo.png" width="400">
+</p>
 # 🌌 Yume no Mahō
 
 Les rêves sont la première forme de magie.
